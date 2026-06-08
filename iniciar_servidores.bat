@@ -3,7 +3,7 @@ REM Script para iniciar automaticamente el servidor proxy y HTTP
 REM Uso: iniciar_servidores.bat
 
 color 0A
-title Servidores HTTP - Proxy & Compartir Archivos
+title Servidores HTTP - Proxy y Compartir Archivos
 
 echo.
 echo ════════════════════════════════════════════════════════
@@ -30,24 +30,24 @@ timeout /t 2 /nobreak
 
 echo.
 echo ════════════════════════════════════════════════════════
-echo   ✅ SERVIDORES ACTIVOS
+echo   SERVIDORES ACTIVOS
 echo ════════════════════════════════════════════════════════
 echo.
-echo   📁 Servidor HTTP (Archivos)
-echo      → http://%IP%:8000
-echo      → http://localhost:8000
+echo   Servidor HTTP (Archivos)
+echo      http://%IP%:8000
+echo      http://localhost:8000
 echo.
-echo   🌐 Servidor Proxy (Internet)
-echo      → http://%IP%:8080
-echo      → http://localhost:8080
+echo   Servidor Proxy (Internet)
+echo      http://%IP%:8080
+echo      http://localhost:8080
 echo.
-echo   📱 USA EN TU CELULAR:
-echo      → http://%IP%:8000 (para archivos locales)
-echo      → http://%IP%:8080 (para internet)
+echo   USA EN TU CELULAR:
+echo      http://%IP%:8000 (para archivos locales)
+echo      http://%IP%:8080 (para internet)
 echo.
 echo ════════════════════════════════════════════════════════
 echo.
-echo [NOTA] Se abrirán dos ventanas nuevas
+echo [NOTA] Se abriran dos ventanas nuevas
 echo        Presiona CTRL+C en cualquier ventana para detenerla
 echo.
 pause
